@@ -43,10 +43,10 @@ export function DesignerCanvas({
   const transformerRef = useRef<Konva.Transformer>(null);
 
   // 🖼️ Shirt images
-  const [front] = useImage("/src/assets/front.png");
-  const [back] = useImage("/src/assets/back.png");
-  const [sleeveLeft] = useImage("/src/assets/left.png");
-  const [sleeveRight] = useImage("/src/assets/right.png");
+  const [front] = useImage("/front.png");
+  const [back] = useImage("/back.png");
+  const [sleeveLeft] = useImage("/left.png");
+  const [sleeveRight] = useImage("/right.png");
 
   const currentImage =
     view === "back"
